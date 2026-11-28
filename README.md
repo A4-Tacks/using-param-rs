@@ -1,5 +1,7 @@
 Add parameters, generics and return types to all functions in the impl block
 
+About enum fields, with a similar crate [enum-struct](https://crates.io/crates/enum-struct)
+
 # Examples
 
 **Add parameters**
